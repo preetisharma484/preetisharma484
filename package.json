@@ -1,0 +1,9 @@
+{
+  "name": "linkedin-post-generator",
+  "version": "1.0.0",
+  "description": "Generate LinkedIn posts using Claude AI",
+  "main": "generateLinkedInPost.js",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0"
+  }
+}
