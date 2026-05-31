@@ -1,9 +1,13 @@
 {
-  "name": "linkedin-post-generator",
+  "name": "video-repurposer",
   "version": "1.0.0",
-  "description": "Generate LinkedIn posts using Claude AI",
-  "main": "generateLinkedInPost.js",
+  "description": "Repurpose YouTube videos into multi-platform social media content using Claude AI",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.39.0"
+    "@anthropic-ai/sdk": "^0.39.0",
+    "youtube-transcript": "^1.2.1"
   }
 }
