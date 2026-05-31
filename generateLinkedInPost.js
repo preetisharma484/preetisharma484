@@ -24,6 +24,25 @@ async function generateLinkedInPost(insights) {
   return message.content[0].text;
 }
 
+async function generateVisual(insights) {
+  const imagePrompt = `
+    Create a clean, professional social media graphic.
+    Main text overlay: "${insights.coreMessage}"
+    Style: Minimal, modern, bold sans-serif typography on a solid or gradient background.
+    No photography. No faces. Brand palette: deep navy and white.
+    Aspect ratio: square (1:1 for Instagram and LinkedIn).
+  `;
+
+  const result = await agent.generateImage({
+    prompt: imagePrompt,
+    width: 1080,
+    height: 1080,
+    model: 'flux'
+  });
+
+  return result.imageUrl;
+}
+
 // Example usage
 const exampleInsights = {
   topic: "AI in marketing",
